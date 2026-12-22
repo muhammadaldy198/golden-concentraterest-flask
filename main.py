@@ -17,8 +17,9 @@ RECIPE = (
     "to marry, then add 71.3g perfumer's alcohol. If any "
     "supplier IFRA limit is lower, cut that note to the limit "
     "and top up alcohol. Shake daily week one, cure cool dark "
-    "28 days; paper-test day 7 and 21. Patch test inner "
-    "forearm 24 hours, wash off if it itches."
+    "28 days; paper-test day 7 and 21, pear first, jasmine-rose "
+    "heart, vanilla-musk trail. Patch test inner forearm 24 "
+    "hours, wash off if it itches."
 )
 
 
